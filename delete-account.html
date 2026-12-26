@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DVR Eye — 계정 삭제 / Account Deletion</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --ink:#1f2430; --muted:#5b6472;
+    --line:#e6e9ef; --accent:#2f6df6; --accent-soft:#eaf1ff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1218; --card:#161b24; --ink:#e7ebf2; --muted:#9aa3b2;
+      --line:#252c38; --accent:#5b8cff; --accent-soft:#1a2740; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:32px 20px 80px}
+  header{margin-bottom:22px}
+  h1{font-size:1.55rem; margin:0 0 6px; letter-spacing:-.01em}
+  .sub{color:var(--muted); font-size:.9rem}
+  .langbar{display:flex; gap:8px; margin:18px 0 0}
+  .langbar button{
+    border:1px solid var(--line); background:var(--card); color:var(--muted);
+    padding:7px 16px; border-radius:999px; cursor:pointer; font-size:.9rem; font-weight:600;
+  }
+  .langbar button[aria-pressed="true"]{ background:var(--accent-soft); color:var(--accent); border-color:transparent}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:24px; margin-top:18px;
+  }
+  h2{font-size:1.1rem; margin:24px 0 8px; letter-spacing:-.01em}
+  h2:first-child{margin-top:0}
+  ul{margin:8px 0; padding-left:20px}
+  li{margin:5px 0}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .tag{display:inline-block; background:var(--accent-soft); color:var(--accent); font-size:.72rem;
+    font-weight:700; padding:2px 9px; border-radius:999px; letter-spacing:.03em; margin-bottom:10px}
+  footer{color:var(--muted); font-size:.85rem; text-align:center; margin-top:28px}
+  .hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">DVR Eye</span>
+    <h1>계정 삭제 · Account Deletion</h1>
+    <div class="sub">앱 / App: DVR Eye · 개발자 / Developer: 김용배 · 최종 업데이트 / Last updated: 2026-12-26</div>
+    <div class="langbar" role="group" aria-label="language">
+      <button id="btn-ko" aria-pressed="true" onclick="setLang('ko')">한국어</button>
+      <button id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <section id="ko" class="card">
+    <p><strong>DVR Eye(개발자 김용배)에서 쓰던 계정과 그 데이터의 삭제를 요청하는 방법입니다.</strong></p>
+
+    <h2>방법 1. 이메일로 요청하기 (앱이 없어도 됩니다)</h2>
+    <ul>
+      <li>DVR Eye에 로그인할 때 쓰던 이메일로 <a href="mailto:sensegood7@gmail.com?subject=DVR%20Eye%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">sensegood7@gmail.com</a>에
+        메일을 보내 주세요. 제목은 "DVR Eye 계정 삭제 요청"으로 적어 주세요.</li>
+      <li>본문에 로그인 방법(이메일 또는 Google 계정)을 적어 주세요. <strong>비밀번호는 적지 마세요.</strong></li>
+      <li>계정 주인이 맞는지 메일로 확인한 뒤, 계정을 관리하는 제조사(JFTECH/XM)에 삭제를 요청하고 30일 안에 결과를 답장으로 알려 드립니다.</li>
+    </ul>
+
+    <h2>방법 2. 앱에서 바로 삭제하기</h2>
+    <ul>
+      <li>DVR Eye를 열고 장치 목록 위쪽의 계정 버튼을 누릅니다.</li>
+      <li>"계정 삭제"를 누르고 안내를 확인한 뒤 다시 "계정 삭제"를 누릅니다.</li>
+      <li>계정에 이메일이나 휴대폰이 연결되어 있으면 받은 인증코드를 입력합니다.</li>
+    </ul>
+
+    <h2>삭제되는 데이터</h2>
+    <ul>
+      <li>제조사(JFTECH/XM) 클라우드 계정(이메일 주소 또는 Google 계정 ID). 제조사의 다른 앱에서 같은 계정을 쓰고 있다면 그 앱에서도 쓸 수 없게 될 수 있습니다.</li>
+      <li>앱에서 삭제한 경우: 그 휴대폰에 저장된 장치 목록과 비밀번호. 이메일로 요청한 경우에는 앱을 삭제하면 지워집니다.</li>
+    </ul>
+
+    <h2>남는 데이터</h2>
+    <ul>
+      <li>녹화기의 설정과 녹화 영상은 이용자의 녹화기에 그대로 있습니다.</li>
+      <li>앱에서 저장한 사진·영상은 휴대폰에 남으며, 앱을 삭제하면 지워집니다.</li>
+      <li>'광고 없애기' 구독은 계정을 삭제해도 해지되지 않습니다. Google Play에서 따로 해지해 주세요.</li>
+      <li>개발자는 계정과 장치 정보를 따로 보관하지 않습니다. 주고받은 요청 메일은 처리를 확인하기 위해 남을 수 있습니다.</li>
+      <li>제조사가 관계 법령 등에 따라 일부 정보를 더 보관하는지는 제조사의 정책에 따릅니다.</li>
+    </ul>
+    <p><a href="index.html">개인정보처리방침</a></p>
+  </section>
+
+  <section id="en" class="card hide">
+    <p><strong>How to request deletion of the account and data you used with DVR Eye (developer: 김용배).</strong></p>
+
+    <h2>Option 1. Request by email (the app is not needed)</h2>
+    <ul>
+      <li>Send an email to <a href="mailto:sensegood7@gmail.com?subject=DVR%20Eye%20account%20deletion%20request">sensegood7@gmail.com</a>
+        from the address you use to sign in to DVR Eye, with the subject "DVR Eye account deletion request".</li>
+      <li>Tell us how you sign in (email or Google account). <strong>Do not include your password.</strong></li>
+      <li>After confirming by email that you own the account, we ask the manufacturer that runs the account service (JFTECH/XM)
+        to delete it, and reply with the result within 30 days.</li>
+    </ul>
+
+    <h2>Option 2. Delete it in the app</h2>
+    <ul>
+      <li>Open DVR Eye and tap the account button above the device list.</li>
+      <li>Tap "계정 삭제" (Delete account), read the notice and tap "계정 삭제" again.</li>
+      <li>If an email address or phone number is linked to the account, enter the verification code you receive.</li>
+    </ul>
+
+    <h2>What is deleted</h2>
+    <ul>
+      <li>Your manufacturer (JFTECH/XM) cloud account (email address or Google account ID). If you use the same account in the
+        manufacturer's other apps, it may stop working there too.</li>
+      <li>When deleted in the app: the device list and passwords stored on that phone. If you request by email, these are
+        removed when you uninstall the app.</li>
+    </ul>
+
+    <h2>What is kept</h2>
+    <ul>
+      <li>Settings and recordings on your own recorder.</li>
+      <li>Photos and videos saved in the app stay on your phone until you uninstall the app.</li>
+      <li>The ad-free subscription is not cancelled by deleting the account. Please cancel it in Google Play.</li>
+      <li>The developer does not keep your account or device information. Request emails may be kept to confirm the request was handled.</li>
+      <li>Whether the manufacturer keeps some information longer, for example to meet legal obligations, depends on its own policy.</li>
+    </ul>
+    <p><a href="index.html">Privacy Policy</a></p>
+  </section>
+
+  <footer>© 2026 DVR Eye</footer>
+</div>
+
+<script>
+  function setLang(l){
+    document.getElementById('ko').classList.toggle('hide', l!=='ko');
+    document.getElementById('en').classList.toggle('hide', l!=='en');
+    document.getElementById('btn-ko').setAttribute('aria-pressed', l==='ko');
+    document.getElementById('btn-en').setAttribute('aria-pressed', l==='en');
+    document.documentElement.lang = l;
+  }
+</script>
+</body>
+</html>

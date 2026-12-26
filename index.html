@@ -51,7 +51,7 @@
   <header>
     <span class="tag">DVR Eye</span>
     <h1>개인정보처리방침 · Privacy Policy</h1>
-    <div class="sub">최종 업데이트 / Last updated: 2026-08-01</div>
+    <div class="sub">최종 업데이트 / Last updated: 2026-12-26</div>
     <div class="langbar" role="group" aria-label="language">
       <button id="btn-ko" aria-pressed="true" onclick="setLang('ko')">한국어</button>
       <button id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
@@ -60,20 +60,28 @@
 
   <section id="ko" class="card">
     <p><strong>핵심 요약: 이 앱은 이용자의 개인정보를 개발자 서버로 수집·전송하지 않습니다.</strong>
-       계정이 없으며, 장치 정보는 이용자의 기기에만 저장됩니다. 영상은 카메라 제조사(JFTECH/XM)의
-       P2P 클라우드를 통해 이용자의 녹화기에서 기기로 직접 전송됩니다.</p>
+       로그인할 때 이메일 주소나 구글 계정 ID가 제조사(JFTECH/XM) 계정 서버로 전송됩니다. 장치 정보는
+       이용자의 기기에 저장되며, 제조사 계정에도 저장될 수 있습니다. 영상은 카메라 제조사(JFTECH/XM)의
+       P2P 클라우드를 통하거나, 내부 IP 또는 공인 IP로 이용자의 녹화기에서 기기로 직접 전송됩니다.</p>
 
     <h2>1. 수집·처리하는 정보</h2>
     <ul>
-      <li><strong>장치 시리얼·계정 정보:</strong> DVR/NVR 등록 시 입력한 클라우드 시리얼 번호와 장치
-        아이디·비밀번호는 <strong>기기에만 저장</strong>되며 개발자에게 전송되지 않습니다.</li>
-      <li><strong>영상 스트림:</strong> 실시간·녹화 영상은 녹화기 제조사(JFTECH/XM)의 P2P 클라우드 중계를
-        통해 이용자의 녹화기에서 이용자의 기기로 전송됩니다. 개발자는 영상에 접근하지 않으며 저장하지도 않습니다.</li>
+      <li><strong>로그인 계정:</strong> 앱을 쓰려면 제조사(JFTECH/XM) 클라우드 계정이나 구글 계정으로 로그인해야 합니다.
+        이메일 주소(또는 휴대폰 번호)와 비밀번호, 또는 구글 계정 ID와 이메일 주소가 제조사 계정 서버로 전송됩니다.
+        구글 계정으로 처음 로그인하면 제조사 계정이 자동으로 만들어집니다.</li>
+      <li><strong>장치 정보:</strong> 장치를 등록할 때 입력한 클라우드 시리얼 번호, IP 주소, 포트, 장치 이름과
+        아이디·비밀번호는 기기에 저장되고 개발자에게 전송되지 않습니다. 로그인한 제조사 계정에도 저장될 수 있습니다.</li>
+      <li><strong>공인 IP 주소:</strong> 밖에서 보기를 설정하거나 주소를 다시 확인할 때, 녹화기가 있는 곳의 공인 IP 주소를
+        확인해 기기에 저장합니다. 위치를 알아내는 데 쓰지 않습니다.</li>
+      <li><strong>영상 스트림:</strong> 실시간·녹화 영상은 녹화기 제조사(JFTECH/XM)의 P2P 클라우드를 통하거나,
+        내부 IP 또는 공인 IP로 이용자의 녹화기에서 이용자의 기기로 직접 전송됩니다. 개발자는 영상에 접근하지 않으며
+        저장하지도 않습니다.</li>
+      <li><strong>음성:</strong> 양방향 통화에서 말하기 버튼을 누르는 동안에만 이용자의 녹화기로 전송됩니다.</li>
       <li><strong>스냅샷·녹화 파일:</strong> 앱에서 저장한 사진·영상은 <strong>기기 저장소에만</strong> 저장됩니다.</li>
       <li><strong>알람 정보·푸시 토큰:</strong> 움직임 감지 알림을 위해 알람 이벤트가 제조사 알람 서버를 경유하며,
         푸시 수신을 위해 기기의 푸시 토큰(FCM)이 제조사 푸시 서버에 등록될 수 있습니다.</li>
       <li><strong>광고(Google AdMob):</strong> 앱은 Google AdMob 광고를 표시합니다. 이를 위해 Google 이
-        광고 식별자, IP 주소, 앱 사용 정보 등을 자체 정책에 따라 수집·처리할 수 있습니다.
+        광고 식별자, IP 주소(대략적인 지역 추정에 쓰일 수 있음), 앱 사용 정보, 앱 성능 정보 등을 자체 정책에 따라 수집·처리할 수 있습니다.
         EEA·영국·스위스 이용자에게는 동의 화면(Google UMP)이 표시됩니다.</li>
     </ul>
 
@@ -81,17 +89,27 @@
     <ul>
       <li><strong>카메라:</strong> 장치 등록용 QR 코드 스캔</li>
       <li><strong>마이크:</strong> 녹화기 양방향 통화(말하기) — 버튼을 누르는 동안에만 사용</li>
-      <li><strong>네트워크:</strong> P2P 스트리밍·알람 조회·광고 로드</li>
+      <li><strong>네트워크:</strong> 영상 스트리밍, 녹화기 찾기와 설정, 밖에서 접속되는지 확인, 알람 조회, 광고 로드</li>
       <li><strong>알림:</strong> 움직임 감지 알림, 백그라운드 감시 상태 표시(Android 13+)</li>
       <li><strong>포그라운드 서비스:</strong> "알람 받고 종료" 선택 시 백그라운드 알람 감시 유지</li>
     </ul>
 
-    <h2>3. 데이터 보관</h2>
-    <p>장치 정보·스냅샷·녹화 파일은 기기에만 저장되며, 장치 삭제 또는 앱 삭제 시 함께 제거됩니다.</p>
+    <h2>3. 데이터 보관과 계정 삭제</h2>
+    <ul>
+      <li>기기에 저장된 장치 정보는 장치를 삭제하거나 앱을 삭제하면 제거됩니다. 앱에서 저장한 사진·영상은 앱을 삭제하면 제거됩니다.</li>
+      <li>앱에서 계정을 삭제할 수 있습니다. 장치 목록 위쪽의 계정 버튼을 누르고 "계정 삭제"를 고르세요. 제조사 계정과
+        이 기기에 저장된 장치 목록·비밀번호가 삭제됩니다.</li>
+      <li>앱 없이도 삭제를 요청할 수 있습니다: <a href="delete-account.html">계정 삭제 안내</a></li>
+      <li>제조사가 관계 법령 등에 따라 일부 정보를 더 보관하는지는 제조사의 정책에 따릅니다.</li>
+    </ul>
 
     <h2>4. 제3자 서비스</h2>
     <ul>
-      <li>JFTECH/XM 클라우드(P2P 중계·알람·푸시) — 녹화기 제조사 서비스</li>
+      <li>JFTECH/XM 클라우드(계정·P2P 중계·알람·푸시·녹화기 비밀번호 찾기) — 녹화기 제조사 서비스</li>
+      <li>P6S 등 다른 방식의 카메라를 추가한 경우 그 카메라 제조사의 접속·알람 서버</li>
+      <li>Google 로그인, Google Play 결제(구독을 구매하는 경우)</li>
+      <li>공인 IP 확인(checkip.amazonaws.com, api.ipify.org): 밖에서 보기를 설정하거나 주소를 다시 확인할 때 접속한 IP 주소가
+        이 서비스에 보입니다.</li>
       <li>Google AdMob / Google Mobile Ads SDK — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
       <li>Firebase Cloud Messaging(푸시 알림)</li>
     </ul>
@@ -106,20 +124,30 @@
 
   <section id="en" class="card hide">
     <p><strong>Summary: this App does not collect or transmit your personal data to the developer.</strong>
-       There is no account; device credentials are stored only on your device. Video travels from your own
-       DVR/NVR to your device via the camera manufacturer's (JFTECH/XM) P2P cloud relay.</p>
+       When you sign in, your email address or Google account ID is sent to the manufacturer's (JFTECH/XM) account
+       server. Device information is stored on your device and may also be stored in your manufacturer account.
+       Video travels from your own DVR/NVR to your device either via the camera manufacturer's (JFTECH/XM) P2P cloud
+       relay or directly over your local network or the recorder's public IP address.</p>
 
     <h2>1. Information We Handle</h2>
     <ul>
-      <li><strong>Device serial &amp; credentials:</strong> the cloud serial number and device username/password you
-        enter are stored <strong>only on your device</strong> and are never sent to the developer.</li>
-      <li><strong>Video streams:</strong> live and recorded video is relayed from your DVR to your device through the
-        manufacturer's (JFTECH/XM) P2P cloud. The developer cannot access or store your video.</li>
+      <li><strong>Sign-in account:</strong> the App requires signing in with a manufacturer (JFTECH/XM) cloud account or a
+        Google account. Your email address (or phone number) and password, or your Google account ID and email address,
+        are sent to the manufacturer's account server. The first Google sign-in automatically creates a manufacturer account.</li>
+      <li><strong>Device information:</strong> the cloud serial number, IP address, port, device name and device
+        username/password you enter are stored on your device and are never sent to the developer. They may also be stored
+        in the manufacturer account you are signed in to.</li>
+      <li><strong>Public IP address:</strong> when remote viewing is set up or rechecked, the App looks up the public IP
+        address of the place where the recorder is and stores it on your device. It is not used to determine your location.</li>
+      <li><strong>Video streams:</strong> live and recorded video travels from your recorder to your device through the
+        manufacturer's (JFTECH/XM) P2P cloud, or directly over your local network or the recorder's public IP address.
+        The developer cannot access or store your video.</li>
+      <li><strong>Voice:</strong> sent to your own recorder only while you hold the talk button.</li>
       <li><strong>Snapshots &amp; recordings:</strong> media you save in the App is stored only on your device.</li>
       <li><strong>Alarm events &amp; push token:</strong> motion alarm events pass through the manufacturer's alarm
         server, and your device's push token (FCM) may be registered there to deliver notifications.</li>
       <li><strong>Advertising (Google AdMob):</strong> the App shows ads via Google AdMob. Google may collect and
-        process data (e.g., advertising ID, IP address, app usage) under its own policies.
+        process data (e.g., advertising ID, IP address, which may be used to estimate your general location, app usage and app performance) under its own policies.
         Users in the EEA/UK/Switzerland are shown a consent form (Google UMP).</li>
     </ul>
 
@@ -127,17 +155,29 @@
     <ul>
       <li><strong>Camera:</strong> scanning the device QR code when adding a DVR</li>
       <li><strong>Microphone:</strong> push-to-talk to the DVR — used only while the talk button is held</li>
-      <li><strong>Network:</strong> P2P streaming, alarm queries, and loading ads</li>
+      <li><strong>Network:</strong> video streaming, finding and setting up recorders, checking remote access, alarm queries, and loading ads</li>
       <li><strong>Notifications:</strong> motion alarms and the background-watch status (Android 13+)</li>
       <li><strong>Foreground service:</strong> keeps alarm watching alive when you exit with "keep alarms"</li>
     </ul>
 
-    <h2>3. Data Storage</h2>
-    <p>Device info, snapshots and recordings are stored locally and removed when you delete the device or uninstall the App.</p>
+    <h2>3. Data Storage and Account Deletion</h2>
+    <ul>
+      <li>Device information on your phone is removed when you delete the device or uninstall the App. Photos and videos saved
+        in the App are removed when you uninstall it.</li>
+      <li>You can delete your account in the App: tap the account button above the device list and choose "계정 삭제"
+        (Delete account). This deletes the manufacturer account and the device list and passwords stored on the phone.</li>
+      <li>You can also request deletion without the App: <a href="delete-account.html">Account deletion</a></li>
+      <li>Whether the manufacturer keeps some information longer, for example to meet legal obligations, depends on the
+        manufacturer's own policy.</li>
+    </ul>
 
     <h2>4. Third-Party Services</h2>
     <ul>
-      <li>JFTECH/XM cloud (P2P relay, alarms, push) — the DVR manufacturer's service</li>
+      <li>JFTECH/XM cloud (accounts, P2P relay, alarms, push, recorder password recovery) — the DVR manufacturer's service</li>
+      <li>If you add another type of camera such as P6S, that camera manufacturer's connection and alarm servers</li>
+      <li>Google Sign-In, and Google Play billing if you buy a subscription</li>
+      <li>Public IP lookup (checkip.amazonaws.com, api.ipify.org): these services see your IP address when the App sets up or
+        rechecks remote viewing</li>
       <li>Google AdMob / Google Mobile Ads SDK — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
       <li>Firebase Cloud Messaging (push notifications)</li>
     </ul>
